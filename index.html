@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manja Beauty & Laser Centar | Početna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="stil.css">
+
+    <style>
+        /* Sekcija sa slikom i tekstom */
+        .about-container { 
+            display: flex; 
+            align-items: center; 
+            gap: 40px; 
+            max-width: 1000px; 
+            margin: 0 auto; 
+        }
+        .about-image { 
+            flex: 0 0 250px; 
+        }
+        .about-image img { 
+            width: 100%; 
+            height: auto; 
+            border-radius: 5px; 
+            box-shadow: var(--shadow);
+            border: 1px solid var(--gold);
+        }
+        .about-text-content { 
+            flex: 1; 
+            text-align: left; 
+        }
+
+        /* Ujednačavanje slika u uslugama */
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .service-box img {
+            width: 100%;
+            height: 250px; /* Fiksna visina za ujednačen izgled */
+            object-fit: cover; /* Sprečava deformaciju slike */
+            border-radius: 5px 5px 0 0;
+        }
+
+        @media (max-width: 768px) {
+            .about-container { flex-direction: column; text-align: center; }
+            .about-text-content { text-align: center; }
+            .about-image { flex: 0 0 200px; margin: 0 auto; }
+        }
+
+        .award-badge { display: inline-block; padding: 15px 30px; border: 1px solid var(--gold); color: var(--gold); font-weight: 600; text-transform: uppercase; margin-top: 25px; letter-spacing: 2px; font-size: 0.9rem; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px; }
+        .price-card { background: var(--white); padding: 40px; box-shadow: var(--shadow); border-top: 4px solid var(--gold); text-align: left; }
+        .price-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #ddd; }
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 40px; }
+        .contact-item { background: white; padding: 30px; box-shadow: var(--shadow); border-radius: 5px; text-align: center; }
+        .contact-item i { color: var(--gold); font-size: 2rem; margin-bottom: 15px; }
+        .map-container { width: 100%; height: 450px; border: 2px solid var(--gold); border-radius: 5px; overflow: hidden; margin-top: 30px; }
+        .footer-socials { margin-top: 25px; }
+        .footer-socials a { color: white; font-size: 1.8rem; margin: 0 15px; transition: 0.3s; text-decoration: none; }
+        .footer-socials a:hover { color: var(--gold); }
+    </style>
+</head>
+<body>
+
+    <a href="tel:0640050269" class="call-btn"><i class="fas fa-phone-alt"></i></a>
+
+    <header>
+        <div class="header-banner"></div>
+        <div class="header-content">
+            <a href="index.html" class="logo">Manja Beauty & Laser Centar</a>
+        </div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="epilacija.html">Laserska Epilacija</a>
+            <a href="trajnasminka.html">Trajna Šminka</a>
+            <a href="cenovnik.html">Cenovnik</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <section class="page-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="t8.jpeg" alt="Manja - Trajna Šminka Expert">
+            </div>
+            <div class="about-text-content">
+                <p>U svetu u kojem brzina često ima prednost nad kvalitetom, pravi rezultati i dalje nastaju tamo gde se znanje, iskustvo i posvećenost spoje u jedno. Naš laser centar Manja je upravo takvo mesto.</p>
+                <p style="margin-top: 20px;">Profesionalno se bavim trajnom šminkom već 6 godina. Ponosna sam na dva osvojena prva mesta za microblading tehniku na internacionalnim takmičenjima, kao i plasman u TOP 10 artista na svetskom takmičenju na Kipru 2024. godine.</p>
+                <div class="award-badge"><i class="fas fa-award"></i> World Top 10 Artist</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background-color: #fff;">
+        <h2 class="section-title">Naše Usluge</h2>
+        <div class="services-container">
+            <div class="service-box">
+                <img src="epilacija1.jpeg" alt="Laserska Epilacija">
+                <div class="service-info">
+                    <h3 style="font-family:'Playfair Display'; color:var(--gold); font-size:1.8rem;">Laserska Epilacija</h3>
+                    <p>Odluka da sebi olakšate svakodnevicu uz manje iritacija.</p>
+                    <a href="epilacija.html" class="btn-saznaj">Saznaj više</a>
+                </div>
+            </div>
+            <div class="service-box">
+                <img src="t4.jpeg" alt="Trajna Šminka">
+                <div class="service-info">
+                    <h3 style="font-family:'Playfair Display'; color:var(--gold); font-size:1.8rem;">Trajna Šminka</h3>
+                    <p>Cilj je zadržati prirodan izgled uz rešavanje estetskih problema.</p>
+                    <a href="trajnasminka.html" class="btn-saznaj">Saznaj više</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section">
+        <h2 class="section-title">Cenovnik</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Trajna šminka</h3>
+                <div class="price-row"><span>Microblading</span><span>Na upit</span></div>
+                <div class="price-row"><span>Puder Obrve</span><span>Na upit</span></div>
+                <div class="price-row"><span>Lash Liner</span><span>Na upit</span></div>
+            </div>
+            <div class="price-card">
+                <h3>Epilacija</h3>
+                <div class="price-row"><span>Celo Telo</span><span>Na upit</span></div>
+                <div class="price-row"><span>Noge</span><span>Na upit</span></div>
+                <div class="price-row"><span>Pazuh</span><span>Na upit</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section" style="background-color: #fff;">
+        <h2 class="section-title">Kontakt i Lokacija</h2>
+        <div class="contact-grid">
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Adresa</h3>
+                <p>Bulevar Zorana Đinđića 85, Novi Beograd</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <h3>Kontakt</h3>
+                <p><a href="tel:0640050269" style="text-decoration:none; color:inherit; font-weight:600;">064 0050 269</a></p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <h3>Radno Vreme</h3>
+                <p>Utorak - Subota: 10h - 19h</p>
+            </div>
+        </div>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2829.914867490059!2d20.4137233!3d44.8232976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a65977926b667%3A0xc0950337c73243f!2sBulevar%20Zorana%20%C4%90in%C4%91i%C4%87a%2085%2C%20Beograd!5e0!3m2!1ssr!2srs!4v1715424000000!5m2!1ssr!2srs" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div style="font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 15px;">Manja Beauty & Laser Centar</div>
+        <p class="footer-quote">"Lepota je u detaljima, a tvoje poverenje je naš najveći uspeh."</p>
+        <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.tiktok.com/@manja_trajna_sminka" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.7rem; opacity: 0.6;">© 2026 MANJA BEAUTY & LASER CENTAR. SVA PRAVA ZADRŽANA.</p>
+    </footer>
+
+</body>
+</html>

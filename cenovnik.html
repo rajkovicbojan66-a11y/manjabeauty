@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cenovnik | Manja Beauty & Laser Centar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="stil.css">
+
+    <style>
+        /* Specifični stilovi za cenovnik */
+        .pricing-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 30px; 
+            margin-top: 40px; 
+        }
+        .price-card { 
+            background: var(--white); 
+            padding: 40px; 
+            box-shadow: var(--shadow); 
+            border-top: 4px solid var(--gold); 
+            text-align: left; 
+        }
+        .price-row { 
+            display: flex; 
+            justify-content: space-between; 
+            padding: 12px 0; 
+            border-bottom: 1px dashed #ddd; 
+        }
+        .price-card h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .pricing-intro {
+            max-width: 900px; 
+            margin: 0 auto 40px; 
+            text-align: justify; /* Tekst je sada obostrano poravnat */
+            line-height: 1.8; 
+            color: #444; 
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="tel:0640050269" class="call-btn"><i class="fas fa-phone-alt"></i></a>
+
+    <header>
+        <div class="header-banner"></div>
+        <div class="header-content">
+            <a href="index.html" class="logo">Manja Beauty & Laser Centar</a>
+        </div>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="epilacija.html">Laserska Epilacija</a>
+            <a href="trajnasminka.html">Trajna Šminka</a>
+            <a href="cenovnik.html">Cenovnik</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main class="page-section">
+        <h1 class="section-title">Cenovnik</h1>
+        
+        <div class="pricing-intro">
+            <p>S obzirom na to da je svaki tretman u našem centru potpuno personalizovan i prilagođen vašim individualnim potrebama, finalne cene formiramo na osnovu upita. Verujemo da svaki klijent zaslužuje jedinstven pristup, pa vas pozivamo da nas kontaktirate direktno kako bismo zajednički odredili najbolji paket usluga za vas. Na raspolaganju smo vam putem telefona za sve hitne informacije i zakazivanje termina. Takođe, slobodno nam pišite na naše profile na društvenim mrežama gde možemo detaljnije razgovarati o vašim željama i očekivanjima. Tu smo da odgovorimo na sva vaša pitanja i pružimo vam vrhunsku uslugu koju zaslužujete.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Trajna šminka</h3>
+                <div class="price-row"><span>Microblading</span><span>Na upit</span></div>
+                <div class="price-row"><span>Puder Obrve</span><span>Na upit</span></div>
+                <div class="price-row"><span>Lash Liner</span><span>Na upit</span></div>
+                <div class="price-row"><span>Aquarelle Lips</span><span>Na upit</span></div>
+            </div>
+            <div class="price-card">
+                <h3>Laserska Epilacija</h3>
+                <div class="price-row"><span>Celo Telo</span><span>Na upit</span></div>
+                <div class="price-row"><span>Noge (cele)</span><span>Na upit</span></div>
+                <div class="price-row"><span>Bikini zona</span><span>Na upit</span></div>
+                <div class="price-row"><span>Pazuh</span><span>Na upit</span></div>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px; text-align: center;">
+            <a href="kontakt.html" class="btn-saznaj">Kontaktirajte nas za ponudu</a>
+        </div>
+    </main>
+
+    <footer>
+        <div style="font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 15px;">Manja Beauty & Laser Centar</div>
+        <p class="footer-quote">"Lepota je u detaljima, a tvoje poverenje je naš najveći uspeh."</p>
+        <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.tiktok.com/@manja_trajna_sminka" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.7rem; opacity: 0.6;">© 2026 MANJA BEAUTY & LASER CENTAR. SVA PRAVA ZADRŽANA.</p>
+    </footer>
+
+</body>
+</html>
